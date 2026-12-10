@@ -4,7 +4,7 @@ Interactive, zero-dependency frontend prototype demonstrating an end-to-end Indi
 
 ## Frontend Access
 
-- **Vercel Deployment :** [View Live Demo](`https://esahayak-eight.vercel.app/`)
+- **Vercel Deployment :** [View Live Demo](https://esahayak-eight.vercel.app/)
   - Since this is a static HTML/CSS/ES-module app (`index.html`, `styles.css`, `src/`), deploying the repository root to Vercel works with zero build configuration.
 
 ## Key Conversion & Drop-Off Checkpoints to Monitor
