@@ -22,5 +22,5 @@ When testing or measuring user behaviour on this prototype, focus on three criti
 3. **Lawyer Conflict Check Token Page (`Step 9: ₹499 Token Deposit`)**
    - *What we check:* Whether users proceed past the `₹499` token payment before a human lawyer checks existing trademarks/patents and before the `₹4,500+` government fee is charged.
    - *Why it matters:* This is the highest-friction step—some users may see an upfront token fee as a deal-breaker, yet it prevents spam/misuse and protects users from losing `₹4,500+` on conflicted marks. Once a user pays the token, they have money at stake (`₹499` adjusted into the final bill) and are significantly more likely to complete the entire filing process.
-[ChatGPT Link] (https://chatgpt.com/share/6b1b02dc-e478-83ee-b0ab-b6035011b3bf)
-[AntiGravity] (https://docs.google.com/document/d/11GgGM8bL9EOdbXNGmZBqRcFO5sxz9Hjp9cx5wtCSjvg/edit?usp=sharing)
+[ChatGPT Link](https://chatgpt.com/share/6b1b02dc-e478-83ee-b0ab-b6035011b3bf)
+[AntiGravity](https://docs.google.com/document/d/11GgGM8bL9EOdbXNGmZBqRcFO5sxz9Hjp9cx5wtCSjvg/edit?usp=sharing)
