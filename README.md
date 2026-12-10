@@ -4,17 +4,8 @@ Interactive, zero-dependency frontend prototype demonstrating an end-to-end Indi
 
 ## Frontend Access
 
-- **Vercel Deployment (Placeholder — update once deployed):** `https://<your-vercel-project>.vercel.app`
+- **Vercel Deployment :** `https://esahayak-eight.vercel.app/`
   - Since this is a static HTML/CSS/ES-module app (`index.html`, `styles.css`, `src/`), deploying the repository root to Vercel works with zero build configuration.
-- **Run Locally:**
-  ```bash
-  node server.mjs
-  ```
-  Then open `http://127.0.0.1:4173`.
-- **Run Tests:**
-  ```bash
-  node --test tests/domain.test.mjs
-  ```
 
 ## Key Conversion & Drop-Off Checkpoints to Monitor
 
