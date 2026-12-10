@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarkSetu — Indian Trademark Registration &amp; Tracking Prototype</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button type="button" class="brand-logo" data-route="home">
+        <span class="brand-badge">®</span>
+        <span>
+          <strong>MarkSetu</strong>
+          <small>India Trademark SaaS • Demo</small>
+        </span>
+      </button>
+      <nav id="top-nav" class="top-nav" aria-label="Primary navigation"></nav>
+    </div>
+  </header>
+
+  <main id="app-root" class="container main-wrap"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>MarkSetu Prototype — Based on Indian Trade Marks Act, 1999 &amp; IP India TM-A lifecycle.</span>
+      <span>Illustrative demo only • Registration is subject to IP India examination and cannot be guaranteed.</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="row-between" style="margin-bottom:10px">
+        <h3 id="modal-title" style="margin:0">Document Preview</h3>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal>Close ✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
